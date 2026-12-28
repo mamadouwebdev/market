@@ -10,5 +10,4 @@ wheels/
 .venv
 
 # Databases
-.*db
-db.*
+src/market/db.*
