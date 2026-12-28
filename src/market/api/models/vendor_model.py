@@ -8,5 +8,8 @@ class Vendor(BaseModel):
     phone = models.CharField("Vendor phone", max_length=9)
     address = models.TextField("Vendor address")
 
+    def __str__(self) -> str:
+        return self.name
+
     class Meta:
         ordering = ("name",)
