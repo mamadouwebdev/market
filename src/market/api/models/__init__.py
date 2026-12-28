@@ -1,6 +1,6 @@
 """Models package"""
 
-from .listing_model import ListingModel
-from .vendor_model import VendorModel
+from .listing_model import Listing
+from .vendor_model import Vendor
 
-__all__ = ["ListingModel", "VendorModel"]
+__all__ = ["Listing", "Vendor"]
